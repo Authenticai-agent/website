@@ -2,7 +2,7 @@ import React from 'react';
 import { Wind, MapPin, ChevronRight } from 'lucide-react';
 
 interface AirQualityCardProps {
-  onNavigate: (view: 'landing' | 'dashboard' | 'airquality') => void;
+  onNavigate: () => void;
 }
 
 export default function AirQualityCard({ onNavigate }: AirQualityCardProps) {
@@ -26,7 +26,7 @@ export default function AirQualityCard({ onNavigate }: AirQualityCardProps) {
       </div>
 
       <button
-        onClick={() => onNavigate('airquality')}
+        onClick={onNavigate}
         className="w-full flex items-center justify-center gap-2 text-brand-purple hover:text-brand-purple font-semibold transition-colors"
       >
         View Details

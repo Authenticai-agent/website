@@ -1,5 +1,8 @@
 import React from 'react';
 import { Users } from 'lucide-react';
+import juraImage from '../assets/images/jura.jpg';
+import valentinaImage from '../assets/images/ValentinaKuncaitiene.jpg';
+import bettinaImage from '../assets/images/Bettinabriz.png';
 
 export default function AboutUs() {
   const teamMembers = [
@@ -7,19 +10,19 @@ export default function AboutUs() {
       name: 'Jura Virkutyte',
       title: 'Chief Executive Officer',
       description: '25+ years of experience, indoor air quality, scientist and professor',
-      imageSrc: 'jura.jpg',
+      imageSrc: juraImage,
     },
     {
       name: 'Valentina Kuncaitiene',
       title: 'Chief Operating Officer',
       description: '2 exits in Europe, grew company from 5 to 400, revenue from $70k to $22M',
-      imageSrc: 'ValentinaKuncaitiene.jpg',
+      imageSrc: valentinaImage,
     },
     {
       name: 'Bettina Briz',
       title: 'Board Advisor',
       description: 'ex-GoPro, semiconductor veteran, hardware scale-up expert',
-      imageSrc: 'Bettinabriz.png',
+      imageSrc: bettinaImage,
     },
   ];
 

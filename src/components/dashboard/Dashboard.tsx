@@ -15,10 +15,14 @@ import DailyBriefing from './DailyBriefing';
 import DashboardFooter from './DashboardFooter';
 
 interface DashboardProps {
-  onNavigate: (view: 'landing' | 'dashboard' | 'airquality') => void;
+  onBack: () => void;
 }
 
-export default function Dashboard({ onNavigate }: DashboardProps) {
+export default function Dashboard({ onBack }: DashboardProps) {
+  const handleNavigateToAirQuality = () => {
+    // For now, we'll just show an alert since we don't have a separate air quality page
+    alert('Air Quality detailed view - Coming Soon!');
+  };
   const [menuOpen, setMenuOpen] = useState(false);
   const [userMenuOpen, setUserMenuOpen] = useState(false);
 
@@ -30,7 +34,7 @@ export default function Dashboard({ onNavigate }: DashboardProps) {
           <div className="flex items-center justify-between h-16">
             <div className="flex items-center gap-8">
               <button
-                onClick={() => onNavigate('landing')}
+                onClick={onBack}
                 className="flex items-center gap-2 text-slate-600 hover:text-brand-purple transition-colors"
               >
                 <ArrowLeft size={20} />
@@ -83,7 +87,7 @@ export default function Dashboard({ onNavigate }: DashboardProps) {
                       Profile
                     </button>
                     <button
-                      onClick={() => onNavigate('landing')}
+                      onClick={onBack}
                       className="w-full text-left px-4 py-2 hover:bg-slate-50 text-slate-700 flex items-center gap-2"
                     >
                       <LogOut size={16} />
@@ -133,7 +137,7 @@ export default function Dashboard({ onNavigate }: DashboardProps) {
 
         <div className="grid lg:grid-cols-3 gap-6 mb-6">
           <RiskCards />
-          <AirQualityCard onNavigate={onNavigate} />
+          <AirQualityCard onNavigate={handleNavigateToAirQuality} />
           <PlanCards />
         </div>
 
