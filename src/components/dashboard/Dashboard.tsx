@@ -3,9 +3,9 @@ import { useState } from 'react';
 import { Menu, X, User, LogOut, ArrowLeft } from 'lucide-react';
 import Logo from '../Logo';
 import DashboardHeader from './DashboardHeader';
-import RiskCard from './RiskCard';
+import RiskCards from './RiskCards';
 import AirQualityCard from './AirQualityCard';
-import PlanCard from './PlanCard';
+import PlanCards from './PlanCards';
 import TomorrowOutlook from './TomorrowOutlook';
 import RiskTrend from './RiskTrend';
 import LungEnergyMeter from './LungEnergyMeter';
@@ -132,9 +132,9 @@ export default function Dashboard({ onNavigate }: DashboardProps) {
         <DashboardHeader />
 
         <div className="grid lg:grid-cols-3 gap-6 mb-6">
-          <RiskCard />
+          <RiskCards />
           <AirQualityCard onNavigate={onNavigate} />
-          <PlanCard />
+          <PlanCards />
         </div>
 
         <TomorrowOutlook />
