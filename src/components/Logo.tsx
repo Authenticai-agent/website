@@ -3,7 +3,7 @@ export default function Logo({ className = "", size = 32 }: { className?: string
     return (
       <div className={`flex items-center gap-2 ${className}`}>
         <img
-          src="/logo.png"
+          src="/Authenticai_logo.png"
           alt="Authenticai Logo"
           width={size}
           height={size}

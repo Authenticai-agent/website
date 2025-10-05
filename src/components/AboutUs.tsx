@@ -4,22 +4,22 @@ import { Users } from 'lucide-react';
 export default function AboutUs() {
   const teamMembers = [
     {
-      name: 'CEO',
+      name: 'Jura Virkutyte',
       title: 'Chief Executive Officer',
       description: '25+ years of experience, indoor air quality, scientist and professor',
-      imageSrc: '/team/ceo.jpg',
+      imageSrc: 'jura.jpg',
     },
     {
-      name: 'COO',
+      name: 'Valentina Kuncaitiene',
       title: 'Chief Operating Officer',
       description: '2 exits in Europe, grew company from 5 to 400, revenue from $70k to $22M',
-      imageSrc: '/team/coo.jpg',
+      imageSrc: 'ValentinaKuncaitiene.jpg',
     },
     {
-      name: 'Board Advisor',
+      name: 'Bettina Briz',
       title: 'Board Advisor',
       description: 'ex-GoPro, semiconductor veteran, hardware scale-up expert',
-      imageSrc: '/team/advisor.jpg',
+      imageSrc: 'Bettinabriz.png',
     },
   ];
 
