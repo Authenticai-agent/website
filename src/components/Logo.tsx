@@ -1,5 +1,5 @@
 import React from 'react';
-import logoImage from '../assets/images/Authenticai_logo.png';
+import logoImage from '../assets/images/authenticailogo.png';
 
 export default function Logo({ className = "", size = 32 }: { className?: string; size?: number }) {
     return (
