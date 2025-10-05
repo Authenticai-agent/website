@@ -11,6 +11,7 @@ import Security from './components/Security';
 import Accessibility from './components/Accessibility';
 import HIPAANotice from './components/HIPAANotice';
 import Contact from './components/Contact';
+import AirQualityPage from './components/dashboard/AirQualityPage';
 import './App.css';
 
 // Navigation wrapper component to handle routing
@@ -28,6 +29,7 @@ function AppRoutes() {
   const handleViewHIPAANotice = () => navigate('/hipaa-notice');
   const handleViewContact = () => navigate('/contact');
   const handleBack = () => navigate('/');
+  const handleNavigateToAirQuality = () => navigate('/airquality');
 
   return (
     <Routes>
@@ -45,7 +47,12 @@ function AppRoutes() {
           onViewContact={handleViewContact}
         />
       } />
-      <Route path="/dashboard" element={<Dashboard onBack={handleBack} />} />
+      <Route path="/dashboard" element={<Dashboard onBack={handleBack} onNavigateToAirQuality={handleNavigateToAirQuality} />} />
+      <Route path="/airquality" element={<AirQualityPage onNavigate={(view) => {
+        if (view === 'landing') handleBack();
+        if (view === 'dashboard') navigate('/dashboard');
+        if (view === 'airquality') navigate('/airquality');
+      }} />} />
       <Route path="/investor-deck" element={<InvestorDeck onBack={handleBack} />} />
       <Route path="/faq" element={<FAQ onBack={handleBack} />} />
       <Route path="/terms" element={<Terms onBack={handleBack} />} />

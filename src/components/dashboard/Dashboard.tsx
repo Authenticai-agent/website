@@ -16,13 +16,10 @@ import DashboardFooter from './DashboardFooter';
 
 interface DashboardProps {
   onBack: () => void;
+  onNavigateToAirQuality: () => void;
 }
 
-export default function Dashboard({ onBack }: DashboardProps) {
-  const handleNavigateToAirQuality = () => {
-    // For now, we'll just show an alert since we don't have a separate air quality page
-    alert('Air Quality detailed view - Coming Soon!');
-  };
+export default function Dashboard({ onBack, onNavigateToAirQuality }: DashboardProps) {
   const [menuOpen, setMenuOpen] = useState(false);
   const [userMenuOpen, setUserMenuOpen] = useState(false);
 
@@ -50,7 +47,7 @@ export default function Dashboard({ onBack }: DashboardProps) {
                   Dashboard
                 </button>
                 <button
-                  onClick={handleNavigateToAirQuality}
+                  onClick={onNavigateToAirQuality}
                   className="text-slate-600 hover:text-slate-900 transition-colors"
                 >
                   Air Quality
@@ -137,7 +134,7 @@ export default function Dashboard({ onBack }: DashboardProps) {
 
         <div className="grid lg:grid-cols-3 gap-6 mb-6">
           <RiskCards />
-          <AirQualityCard onNavigate={handleNavigateToAirQuality} />
+          <AirQualityCard onNavigate={onNavigateToAirQuality} />
           <PlanCards />
         </div>
 
