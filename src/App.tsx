@@ -1,5 +1,5 @@
-import React, { useState } from 'react';
-import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
+import React from 'react';
+import { BrowserRouter as Router, Routes, Route, Navigate, useNavigate } from 'react-router-dom';
 import LandingPage from './components/LandingPage';
 import Dashboard from './components/dashboard/Dashboard';
 import InvestorDeck from './components/InvestorDeck';
@@ -13,112 +13,58 @@ import HIPAANotice from './components/HIPAANotice';
 import Contact from './components/Contact';
 import './App.css';
 
+// Navigation wrapper component to handle routing
+function AppRoutes() {
+  const navigate = useNavigate();
+
+  const handleEnterApp = () => navigate('/dashboard');
+  const handleViewInvestorDeck = () => navigate('/investor-deck');
+  const handleViewFAQ = () => navigate('/faq');
+  const handleViewTerms = () => navigate('/terms');
+  const handleViewPrivacy = () => navigate('/privacy');
+  const handleViewSupport = () => navigate('/support');
+  const handleViewSecurity = () => navigate('/security');
+  const handleViewAccessibility = () => navigate('/accessibility');
+  const handleViewHIPAANotice = () => navigate('/hipaa-notice');
+  const handleViewContact = () => navigate('/contact');
+  const handleBack = () => navigate('/');
+
+  return (
+    <Routes>
+      <Route path="/" element={
+        <LandingPage
+          onEnterApp={handleEnterApp}
+          onViewInvestorDeck={handleViewInvestorDeck}
+          onViewFAQ={handleViewFAQ}
+          onViewTerms={handleViewTerms}
+          onViewPrivacy={handleViewPrivacy}
+          onViewSupport={handleViewSupport}
+          onViewSecurity={handleViewSecurity}
+          onViewAccessibility={handleViewAccessibility}
+          onViewHIPAANotice={handleViewHIPAANotice}
+          onViewContact={handleViewContact}
+        />
+      } />
+      <Route path="/dashboard" element={<Dashboard onBack={handleBack} />} />
+      <Route path="/investor-deck" element={<InvestorDeck onBack={handleBack} />} />
+      <Route path="/faq" element={<FAQ onBack={handleBack} />} />
+      <Route path="/terms" element={<Terms onBack={handleBack} />} />
+      <Route path="/privacy" element={<PrivacyPolicy onBack={handleBack} />} />
+      <Route path="/support" element={<Support onBack={handleBack} />} />
+      <Route path="/security" element={<Security onBack={handleBack} />} />
+      <Route path="/accessibility" element={<Accessibility onBack={handleBack} />} />
+      <Route path="/hipaa-notice" element={<HIPAANotice onBack={handleBack} />} />
+      <Route path="/contact" element={<Contact onBack={handleBack} />} />
+      <Route path="*" element={<Navigate to="/" replace />} />
+    </Routes>
+  );
+}
+
 function App() {
-  const [currentPage, setCurrentPage] = useState('landing');
-
-  const handleEnterApp = () => {
-    setCurrentPage('dashboard');
-  };
-
-  const handleViewInvestorDeck = () => {
-    setCurrentPage('investor-deck');
-  };
-
-  const handleViewFAQ = () => {
-    setCurrentPage('faq');
-  };
-
-  const handleViewTerms = () => {
-    setCurrentPage('terms');
-  };
-
-  const handleViewPrivacy = () => {
-    setCurrentPage('privacy');
-  };
-
-  const handleViewSupport = () => {
-    setCurrentPage('support');
-  };
-
-  const handleViewSecurity = () => {
-    setCurrentPage('security');
-  };
-
-  const handleViewAccessibility = () => {
-    setCurrentPage('accessibility');
-  };
-
-  const handleViewHIPAANotice = () => {
-    setCurrentPage('hipaa-notice');
-  };
-
-  const handleViewContact = () => {
-    setCurrentPage('contact');
-  };
-
-  const handleBack = () => {
-    setCurrentPage('landing');
-  };
-
-  const renderCurrentPage = () => {
-    switch (currentPage) {
-      case 'landing':
-        return (
-          <LandingPage
-            onEnterApp={handleEnterApp}
-            onViewInvestorDeck={handleViewInvestorDeck}
-            onViewFAQ={handleViewFAQ}
-            onViewTerms={handleViewTerms}
-            onViewPrivacy={handleViewPrivacy}
-            onViewSupport={handleViewSupport}
-            onViewSecurity={handleViewSecurity}
-            onViewAccessibility={handleViewAccessibility}
-            onViewHIPAANotice={handleViewHIPAANotice}
-            onViewContact={handleViewContact}
-          />
-        );
-      case 'dashboard':
-        return <Dashboard onBack={handleBack} />;
-      case 'investor-deck':
-        return <InvestorDeck onBack={handleBack} />;
-      case 'faq':
-        return <FAQ onBack={handleBack} />;
-      case 'terms':
-        return <Terms onBack={handleBack} />;
-      case 'privacy':
-        return <PrivacyPolicy onBack={handleBack} />;
-      case 'support':
-        return <Support onBack={handleBack} />;
-      case 'security':
-        return <Security onBack={handleBack} />;
-      case 'accessibility':
-        return <Accessibility onBack={handleBack} />;
-      case 'hipaa-notice':
-        return <HIPAANotice onBack={handleBack} />;
-      case 'contact':
-        return <Contact onBack={handleBack} />;
-      default:
-        return (
-          <LandingPage
-            onEnterApp={handleEnterApp}
-            onViewInvestorDeck={handleViewInvestorDeck}
-            onViewFAQ={handleViewFAQ}
-            onViewTerms={handleViewTerms}
-            onViewPrivacy={handleViewPrivacy}
-            onViewSupport={handleViewSupport}
-            onViewSecurity={handleViewSecurity}
-            onViewAccessibility={handleViewAccessibility}
-            onViewHIPAANotice={handleViewHIPAANotice}
-            onViewContact={handleViewContact}
-          />
-        );
-    }
-  };
-
   return (
     <Router>
       <div className="App">
-        {renderCurrentPage()}
+        <AppRoutes />
       </div>
     </Router>
   );
