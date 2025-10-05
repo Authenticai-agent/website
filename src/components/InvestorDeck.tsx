@@ -218,13 +218,6 @@ export default function InvestorDeck({ onBack }: InvestorDeckProps) {
                 <p className="text-sm text-slate-600 leading-relaxed mb-4">
                   25+ years environmental health expertise. Published scientist. Personal survival mission fuels dedication.
                 </p>
-                <a
-                  href="mailto:jura@authenticai.ai"
-                  className="inline-flex items-center gap-2 px-4 py-2 bg-brand-purple text-white rounded-full text-sm font-semibold hover:opacity-90 transition-all"
-                >
-                  <Mail size={16} />
-                  Contact
-                </a>
               </div>
 
               <div className="text-center p-6 bg-gradient-to-br from-green-50 to-emerald-50 rounded-xl">
@@ -234,13 +227,6 @@ export default function InvestorDeck({ onBack }: InvestorDeckProps) {
                 <p className="text-sm text-slate-600 leading-relaxed mb-4">
                   2 successful exits in Europe. Scaled from $70k to $22M revenue. 5 to 400 people.
                 </p>
-                <a
-                  href="mailto:jura@authenticai.ai"
-                  className="inline-flex items-center gap-2 px-4 py-2 bg-brand-success text-white rounded-full text-sm font-semibold hover:opacity-90 transition-all"
-                >
-                  <Mail size={16} />
-                  Contact
-                </a>
               </div>
 
               <div className="text-center p-6 bg-gradient-to-br from-orange-50 to-red-50 rounded-xl">
@@ -250,13 +236,6 @@ export default function InvestorDeck({ onBack }: InvestorDeckProps) {
                 <p className="text-sm text-slate-600 leading-relaxed mb-4">
                   Consumer hardware scaling expert. Retail distribution specialist.
                 </p>
-                <a
-                  href="mailto:jura@authenticai.ai"
-                  className="inline-flex items-center gap-2 px-4 py-2 bg-brand-warning text-white rounded-full text-sm font-semibold hover:opacity-90 transition-all"
-                >
-                  <Mail size={16} />
-                  Contact
-                </a>
               </div>
             </div>
           </div>
