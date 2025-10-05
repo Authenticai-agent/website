@@ -50,7 +50,7 @@ export default function Dashboard({ onBack }: DashboardProps) {
                   Dashboard
                 </button>
                 <button
-                  onClick={() => onNavigate('airquality')}
+                  onClick={handleNavigateToAirQuality}
                   className="text-slate-600 hover:text-slate-900 transition-colors"
                 >
                   Air Quality
