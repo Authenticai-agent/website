@@ -2,7 +2,7 @@ import React from 'react';
 import { useState, useEffect } from 'react';
 import Hero from './Hero';
 import InvisibleCrisis from './InvisibleCrisis';
-import HowItWorks from './HowItWorks';
+import HowitWorks from './HowitWorks';
 import Features from './Features';
 import ForEveryBreath from './ForEveryBreath';
 import Privacy from './Privacy';
@@ -38,7 +38,7 @@ export default function LandingPage({ onEnterApp, onViewInvestorDeck, onViewFAQ,
     <div className="min-h-screen bg-white">
       <Hero scrolled={scrolled} onEnterApp={onEnterApp} />
       <InvisibleCrisis />
-      <HowItWorks />
+      <HowitWorks />
       <Features />
       <ForEveryBreath />
       <Privacy />
