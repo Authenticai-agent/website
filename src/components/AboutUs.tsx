@@ -1,0 +1,82 @@
+import React from 'react';
+import { Users } from 'lucide-react';
+
+export default function AboutUs() {
+  const teamMembers = [
+    {
+      name: 'CEO',
+      title: 'Chief Executive Officer',
+      description: '25+ years of experience, indoor air quality, scientist and professor',
+      imageSrc: '/team/ceo.jpg',
+    },
+    {
+      name: 'COO',
+      title: 'Chief Operating Officer',
+      description: '2 exits in Europe, grew company from 5 to 400, revenue from $70k to $22M',
+      imageSrc: '/team/coo.jpg',
+    },
+    {
+      name: 'Board Advisor',
+      title: 'Board Advisor',
+      description: 'ex-GoPro, semiconductor veteran, hardware scale-up expert',
+      imageSrc: '/team/advisor.jpg',
+    },
+  ];
+
+  return (
+    <section id="about" className="py-24 bg-gradient-to-br from-slate-50 via-blue-50 to-emerald-50">
+      <div className="max-w-6xl mx-auto px-6">
+        <div className="text-center mb-16">
+          <div className="inline-flex items-center gap-2 mb-4">
+            <Users className="text-brand-purple" size={36} />
+          </div>
+          <h2 className="text-5xl md:text-6xl font-bold text-brand-text mb-6">
+            About Us
+          </h2>
+          <p className="text-xl text-slate-600 max-w-3xl mx-auto leading-relaxed">
+            AuthenticAI stands apart because we don't just measure air — we make it actionable.
+          </p>
+        </div>
+
+        <div className="grid md:grid-cols-3 gap-8">
+          {teamMembers.map((member, index) => (
+            <div
+              key={index}
+              className="bg-white rounded-2xl shadow-xl overflow-hidden hover:shadow-2xl transition-all duration-300 transform hover:scale-105"
+            >
+              <div className="aspect-square bg-gradient-to-br from-brand-purple to-brand-blue relative overflow-hidden">
+                <img
+                  src={member.imageSrc}
+                  alt={member.name}
+                  className="w-full h-full object-cover"
+                />
+              </div>
+              <div className="p-6">
+                <h3 className="text-2xl font-bold text-brand-text mb-2">
+                  {member.name}
+                </h3>
+                <p className="text-brand-purple font-semibold mb-3">
+                  {member.title}
+                </p>
+                <p className="text-slate-600 leading-relaxed">
+                  {member.description}
+                </p>
+              </div>
+            </div>
+          ))}
+        </div>
+
+        <div className="mt-16 text-center">
+          <div className="bg-white rounded-2xl p-8 shadow-lg border border-slate-200 max-w-3xl mx-auto">
+            <h3 className="text-3xl font-bold text-brand-text mb-4">
+              Our Mission
+            </h3>
+            <p className="text-lg text-slate-700 leading-relaxed">
+              We're building the future of environmental health intelligence. Our team combines decades of expertise in air quality science, operational excellence, and hardware innovation to create solutions that truly make a difference in people's lives.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}

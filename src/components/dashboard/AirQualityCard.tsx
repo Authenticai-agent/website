@@ -1,3 +1,4 @@
+import React from 'react';
 import { Wind, MapPin, ChevronRight } from 'lucide-react';
 
 interface AirQualityCardProps {
