@@ -1,6 +1,9 @@
 import React from 'react';
 import { ArrowLeft, Target, TrendingUp, Users, DollarSign, Zap, CheckCircle, X, AlertTriangle, Mail } from 'lucide-react';
 import Logo from './Logo';
+import juraImage from '../assets/images/jura.jpg';
+import valentinaImage from '../assets/images/ValentinaKuncaitiene.jpg';
+import bettinaImage from '../assets/images/Bettinabriz.png';
 
 interface InvestorDeckProps {
   onBack: () => void;
@@ -209,7 +212,7 @@ export default function InvestorDeck({ onBack }: InvestorDeckProps) {
 
             <div className="space-y-6">
               <div className="text-center p-6 bg-gradient-to-br from-purple-50 to-blue-50 rounded-xl">
-                <img src="/jura.jpg" alt="Jura" className="w-24 h-24 rounded-full mx-auto mb-4 object-cover" />
+                <img src={juraImage} alt="Jura" className="w-24 h-24 rounded-full mx-auto mb-4 object-cover" />
                 <h3 className="text-xl font-bold text-brand-text mb-1">Jura</h3>
                 <p className="text-brand-purple font-semibold mb-2">CEO & Founder</p>
                 <p className="text-sm text-slate-600 leading-relaxed mb-4">
@@ -225,7 +228,7 @@ export default function InvestorDeck({ onBack }: InvestorDeckProps) {
               </div>
 
               <div className="text-center p-6 bg-gradient-to-br from-green-50 to-emerald-50 rounded-xl">
-                <img src="/ValentinaKuncaitiene.jpg" alt="Valentina" className="w-24 h-24 rounded-full mx-auto mb-4 object-cover" />
+                <img src={valentinaImage} alt="Valentina" className="w-24 h-24 rounded-full mx-auto mb-4 object-cover" />
                 <h3 className="text-xl font-bold text-brand-text mb-1">COO & Co-founder</h3>
                 <p className="text-brand-success font-semibold mb-2">Scaling Expert</p>
                 <p className="text-sm text-slate-600 leading-relaxed mb-4">
@@ -241,7 +244,7 @@ export default function InvestorDeck({ onBack }: InvestorDeckProps) {
               </div>
 
               <div className="text-center p-6 bg-gradient-to-br from-orange-50 to-red-50 rounded-xl">
-                <img src="/Bettinabriz.png" alt="Board Advisor" className="w-24 h-24 rounded-full mx-auto mb-4 object-cover" />
+                <img src={bettinaImage} alt="Board Advisor" className="w-24 h-24 rounded-full mx-auto mb-4 object-cover" />
                 <h3 className="text-xl font-bold text-brand-text mb-1">Board Advisor</h3>
                 <p className="text-brand-warning font-semibold mb-2">Ex-GoPro</p>
                 <p className="text-sm text-slate-600 leading-relaxed mb-4">
