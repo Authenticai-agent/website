@@ -295,7 +295,7 @@ export default function InvestorDeck({ onBack }: InvestorDeckProps) {
             <h2 className="text-4xl font-bold">Investment Opportunity</h2>
           </div>
           <p className="text-2xl mb-8 leading-relaxed">
-            Your investment can save lives and build a billion-dollar company
+            A $750,000 raise will fund the launch of Authenticai's premium AI health platform, adding predictive environmental intelligence, behavioral analytics, and personalized prevention insights to the existing MVP. The capital will support full product build-out, data integration, and distribution through healthcare partners, app marketplaces, and influencer-driven wellness channels, accelerating to 1,000 paying users in the first six months.
           </p>
 
           <div className="grid md:grid-cols-3 gap-6 mb-8">
