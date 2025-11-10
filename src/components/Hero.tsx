@@ -54,9 +54,24 @@ export default function Hero({ scrolled, onEnterApp }: HeroProps) {
 
         <div className="mt-20 grid grid-cols-1 md:grid-cols-3 gap-8">
           {[
-            { value: '$332K', label: 'Annual Savings', subtext: 'Per medium-sized practice' },
-            { value: '228hrs', label: 'Saved Per Week', subtext: 'Through automation' },
-            { value: '25-40%', label: 'Retention Boost', subtext: 'Client engagement increase' }
+            { 
+              value: '$332K', 
+              label: 'Practice Annual Savings', 
+              subtext: 'Per medium-sized therapy practice',
+              detail: 'Through workflow automation'
+            },
+            { 
+              value: '89%', 
+              label: 'Daily App Engagement', 
+              subtext: 'Users check wellness insights daily',
+              detail: 'Connecting therapy to everyday life'
+            },
+            { 
+              value: '4.8x', 
+              label: 'Retreat ROI Multiplier', 
+              subtext: 'Higher guest satisfaction & repeat bookings',
+              detail: 'Through seamless pre/post-retreat care'
+            }
           ].map((stat, index) => (
             <div
               key={index}
@@ -64,7 +79,8 @@ export default function Hero({ scrolled, onEnterApp }: HeroProps) {
             >
               <div className="text-4xl font-bold text-brand-purple mb-2">{stat.value}</div>
               <div className="text-lg font-semibold text-brand-text mb-1">{stat.label}</div>
-              <div className="text-sm text-slate-600">{stat.subtext}</div>
+              <div className="text-sm text-slate-600 mb-2">{stat.subtext}</div>
+              <div className="text-xs text-brand-purple font-medium">{stat.detail}</div>
             </div>
           ))}
         </div>
