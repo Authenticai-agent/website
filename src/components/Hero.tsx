@@ -85,5 +85,6 @@ export default function Hero({ scrolled, onEnterApp }: HeroProps) {
           ))}
         </div>
       </div>
+    </div>
   );
 }
