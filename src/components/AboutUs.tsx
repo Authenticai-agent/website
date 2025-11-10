@@ -8,7 +8,7 @@ export default function AboutUs() {
     {
       name: 'Jura Virkutyte',
       title: 'Chief Executive Officer',
-      description: '25+ years of experience, environmental health, scientist and professor',
+      description: '25+ years of experience, AI automation and growth officer, environmental health, scientist and professor',
       imageSrc: juraImage,
     },
     {
