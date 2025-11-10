@@ -1,5 +1,4 @@
-import React from 'react';
-import { Heart, Users, Baby, Trophy } from 'lucide-react';
+import { Building2, Smartphone, Mountain, Heart } from 'lucide-react';
 
 export default function ForEveryBreath() {
   return (
@@ -12,19 +11,19 @@ export default function ForEveryBreath() {
             <Heart className="text-white" size={36} fill="white" />
           </div>
           <h2 className="text-5xl md:text-6xl font-bold mb-6">
-            Designed for Every Breath
+            Connected Wellness Ecosystem
           </h2>
           <p className="text-xl text-blue-50 max-w-3xl mx-auto leading-relaxed">
-            Whether you're managing asthma, living in a polluted city, or just want to feel better — Authenticai empowers you to take control of your environment.
+            From therapy practices to personal wellness to immersive retreats — AuthenticAI connects every journey into a seamless, automated flow of care.
           </p>
         </div>
 
         <div className="grid md:grid-cols-4 gap-6 mb-12">
           {[
-            { icon: Users, label: 'Families' },
-            { icon: Trophy, label: 'Athletes' },
-            { icon: Baby, label: 'Children' },
-            { icon: Heart, label: 'Lung Care' }
+            { icon: Building2, label: 'Therapy Practices', description: 'HIPAA-compliant automation for intake, scheduling, and documentation' },
+            { icon: Smartphone, label: 'Wellness App', description: 'Daily environmental intelligence and mindful guidance' },
+            { icon: Mountain, label: 'Retreats', description: 'End-to-end automation for immersive wellness experiences' },
+            { icon: Heart, label: 'Connected Care', description: 'Seamless integration across all wellness touchpoints' }
           ].map((item, index) => {
             const Icon = item.icon;
             return (
@@ -33,7 +32,8 @@ export default function ForEveryBreath() {
                 className="bg-white/10 backdrop-blur-sm rounded-2xl p-6 text-center hover:bg-white/20 transition-all hover:-translate-y-1 border border-white/20"
               >
                 <Icon className="mx-auto mb-3" size={40} />
-                <div className="text-lg font-semibold">{item.label}</div>
+                <div className="text-lg font-semibold mb-2">{item.label}</div>
+                <div className="text-sm text-blue-100 leading-relaxed">{item.description}</div>
               </div>
             );
           })}
@@ -41,13 +41,13 @@ export default function ForEveryBreath() {
 
         <div className="text-center space-y-4">
           <p className="text-2xl font-semibold">
-            For families, athletes, children, and anyone who cares about their lungs
+            For therapy practices, wellness seekers, retreat organizers, and care providers
           </p>
           <p className="text-xl text-blue-50">
-            Because clean air is not a luxury.
+            Because connected care is not a luxury — it's the future.
           </p>
           <p className="text-3xl font-bold mt-8">
-            Every breath counts. Authenticai makes each one safer.
+            Every journey connects. AuthenticAI makes each one meaningful.
           </p>
         </div>
       </div>
