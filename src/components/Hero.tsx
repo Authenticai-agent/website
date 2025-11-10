@@ -55,22 +55,22 @@ export default function Hero({ scrolled, onEnterApp }: HeroProps) {
         <div className="mt-20 grid grid-cols-1 md:grid-cols-3 gap-8">
           {[
             { 
-              value: '$332K', 
-              label: 'Practice Annual Savings', 
-              subtext: 'Per medium-sized therapy practice',
-              detail: 'Through workflow automation'
+              value: '3 Pillars', 
+              label: 'Complete Wellness Ecosystem', 
+              subtext: 'Therapy, App & Retreats connected',
+              detail: 'Mind, Body & Soul integration'
             },
             { 
-              value: '89%', 
-              label: 'Daily App Engagement', 
-              subtext: 'Users check wellness insights daily',
-              detail: 'Connecting therapy to everyday life'
+              value: '24/7', 
+              label: 'Continuous Care Support', 
+              subtext: 'From therapy sessions to daily life',
+              detail: 'Never break the wellness journey'
             },
             { 
-              value: '4.8x', 
-              label: 'Retreat ROI Multiplier', 
-              subtext: 'Higher guest satisfaction & repeat bookings',
-              detail: 'Through seamless pre/post-retreat care'
+              value: '100%', 
+              label: 'HIPAA-Compliant Security', 
+              subtext: 'Your wellness data protected',
+              detail: 'Trust in every interaction'
             }
           ].map((stat, index) => (
             <div

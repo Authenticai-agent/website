@@ -27,7 +27,7 @@ export default function Features() {
     {
       icon: Repeat,
       title: 'Retention & Reactivation',
-      description: 'Automated no-show follow-ups and rebooking flows that boost retention by 25-40%.',
+      description: 'Automated no-show follow-ups and rebooking flows that boost client retention and engagement.',
       color: 'from-emerald-500 to-teal-500',
       category: 'Therapy'
     },

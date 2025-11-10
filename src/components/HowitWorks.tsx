@@ -5,7 +5,7 @@ export default function HowItWorks() {
     {
       icon: Building2,
       title: 'Therapy Practice Automation',
-      description: 'HIPAA-compliant automation for intake, scheduling, documentation, and client retention. Reduce admin work by 228 hours per week while staying fully compliant.'
+      description: 'HIPAA-compliant automation for intake, scheduling, documentation, and client retention. Streamline operations while staying fully compliant.'
     },
     {
       icon: Smartphone,
