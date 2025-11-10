@@ -1,4 +1,3 @@
-import React from 'react';
 import { Wind } from 'lucide-react';
 import Logo from './Logo';
 
@@ -30,19 +29,19 @@ export default function Hero({ scrolled, onEnterApp }: HeroProps) {
       <div className="relative z-10 max-w-6xl mx-auto px-6 py-32 text-center">
         <div className="animate-fade-in-up">
           <div className="inline-block mb-6 px-4 py-2 bg-yellow-100 text-brand-text rounded-full text-sm font-semibold">
-            The Future of Environmental Health
+            🌿 The Connected Wellness Ecosystem
           </div>
 
           <h1 className="text-6xl md:text-7xl lg:text-8xl font-bold text-brand-text mb-6 leading-tight">
-            Breathe Smarter.
+            Automate Care.
             <br />
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-brand-purple to-brand-blue">
-              Live Healthier.
+              Amplify Wellness.
             </span>
           </h1>
 
           <p className="text-xl md:text-2xl text-slate-600 mb-12 max-w-3xl mx-auto leading-relaxed">
-            Authenticai transforms invisible air data into personalized health insights - helping you predict, prevent, and protect against respiratory risks every day.
+            AuthenticAI bridges therapy practices, retreats, and personal wellness intelligence into a single, seamless flow — connecting every journey from first contact to long-term wellness.
           </p>
 
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
@@ -55,9 +54,9 @@ export default function Hero({ scrolled, onEnterApp }: HeroProps) {
 
         <div className="mt-20 grid grid-cols-1 md:grid-cols-3 gap-8">
           {[
-            { value: '20,000', label: 'breaths per day', subtext: 'Most unaware of air quality' },
-            { value: '5x', label: 'more polluted indoors', subtext: 'Than outdoor air' },
-            { value: '1.6M', label: 'ER visits yearly', subtext: 'Due to asthma attacks' }
+            { value: '$332K', label: 'Annual Savings', subtext: 'Per medium-sized practice' },
+            { value: '228hrs', label: 'Saved Per Week', subtext: 'Through automation' },
+            { value: '25-40%', label: 'Retention Boost', subtext: 'Client engagement increase' }
           ].map((stat, index) => (
             <div
               key={index}

@@ -1,4 +1,3 @@
-import React from 'react';
 import { Users } from 'lucide-react';
 import juraImage from '../assets/images/jura.jpg';
 import valentinaImage from '../assets/images/ValentinaKuncaitiene.jpg';
@@ -37,7 +36,7 @@ export default function AboutUs() {
             About Us
           </h2>
           <p className="text-xl text-slate-600 max-w-3xl mx-auto leading-relaxed">
-            AuthenticAI stands apart because we don't just measure air — we make it actionable.
+            We're building the Intelligence Layer for Human and Environmental Wellness — connecting therapy, retreats, and personal wellness into one seamless ecosystem.
           </p>
         </div>
 
@@ -75,7 +74,7 @@ export default function AboutUs() {
               Our Mission
             </h3>
             <p className="text-lg text-slate-700 leading-relaxed">
-              We're building the future of environmental health intelligence. Our team combines decades of expertise in air quality science, operational excellence, and hardware innovation to create solutions that truly make a difference in people's lives.
+              AuthenticAI creates a continuous circle of care where every interaction — from therapy practices to wellness apps to immersive retreats — is connected, measurable, and meaningful. We believe wellness should be automated, personalized, and accessible.
             </p>
           </div>
         </div>

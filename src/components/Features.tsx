@@ -1,120 +1,121 @@
-import React from 'react';
-import { Activity, FileText, Battery, Flame, Shield, Users, Calendar, Sparkles, Trophy, Home, Brain, Bell, LineChart, Zap, MessageSquare } from 'lucide-react';
+import { Calendar, FileText, Shield, Users, Smartphone, Wind, Heart, TrendingUp, Mountain, Mail, CheckCircle, BarChart3, Clock, Repeat } from 'lucide-react';
 
 export default function Features() {
   const features = [
+    // Therapy Practice Automation
     {
-      icon: Activity,
-      title: 'Daily Breathing Risk Score',
-      description: 'A personalized index combining air quality, allergens, and weather sensitivity.',
-      color: 'from-blue-500 to-cyan-500'
+      icon: Calendar,
+      title: 'Intake & Onboarding',
+      description: 'Digital forms, insurance verification, and automated appointment scheduling with zero manual effort.',
+      color: 'from-blue-500 to-cyan-500',
+      category: 'Therapy'
+    },
+    {
+      icon: Clock,
+      title: '24/7 After-Hours Handling',
+      description: 'Voice and text automation for inquiries, rescheduling, and smart routing to on-call therapists.',
+      color: 'from-brand-purple to-teal-500',
+      category: 'Therapy'
     },
     {
       icon: FileText,
-      title: 'AI Health Briefings',
-      description: 'Medical-grade daily summaries with prevention and wellness tips tailored to your profile.',
-      color: 'from-brand-purple to-teal-500'
+      title: 'AI Documentation',
+      description: 'Automated transcription and SOAP note summaries synced with EHR systems.',
+      color: 'from-amber-500 to-orange-500',
+      category: 'Therapy'
     },
     {
-      icon: Battery,
-      title: 'Lung Energy Meter',
-      description: 'Track progress, streaks, and milestones as you build healthier habits.',
-      color: 'from-amber-500 to-orange-500'
+      icon: Repeat,
+      title: 'Retention & Reactivation',
+      description: 'Automated no-show follow-ups and rebooking flows that boost retention by 25-40%.',
+      color: 'from-emerald-500 to-teal-500',
+      category: 'Therapy'
     },
     {
-      icon: Flame,
-      title: 'Pollen & Fire Tracker',
-      description: 'Instant alerts for allergy and wildfire-related risks in your area.',
-      color: 'from-red-500 to-rose-500'
+      icon: BarChart3,
+      title: 'Analytics Dashboard',
+      description: 'Real-time insights on show rates, cancellations, and saved admin hours.',
+      color: 'from-violet-500 to-purple-500',
+      category: 'Therapy'
     },
     {
       icon: Shield,
-      title: 'Privacy Dashboard',
-      description: 'Full transparency. No ads, no data selling, ever.',
-      color: 'from-slate-500 to-slate-600'
+      title: 'HIPAA Compliance',
+      description: 'Fully compliant infrastructure with BAA-signed partners and encrypted storage.',
+      color: 'from-slate-500 to-slate-600',
+      category: 'Therapy'
+    },
+    // Wellness App
+    {
+      icon: Wind,
+      title: 'Personal Wellness Index',
+      description: 'Daily score combining air quality, humidity, and environmental stressors.',
+      color: 'from-brand-blue to-cyan-600',
+      category: 'Wellness App'
+    },
+    {
+      icon: Heart,
+      title: 'Mindful Check-Ins',
+      description: 'Reflection and breathing exercises personalized to current environmental conditions.',
+      color: 'from-pink-500 to-rose-500',
+      category: 'Wellness App'
+    },
+    {
+      icon: Smartphone,
+      title: 'Daily Wellness Briefing',
+      description: 'Summary of air quality, mood trends, and personalized recommendations.',
+      color: 'from-indigo-500 to-purple-500',
+      category: 'Wellness App'
+    },
+    {
+      icon: TrendingUp,
+      title: '100-Day Program',
+      description: 'Breathing and movement program for allergies, asthma, and stress management.',
+      color: 'from-orange-500 to-red-500',
+      category: 'Wellness App'
     },
     {
       icon: Users,
-      title: 'Community Sensors',
-      description: 'Join neighborhood-based monitoring networks to map clean-air zones together.',
-      color: 'from-violet-500 to-purple-500',
-      badge: 'Coming Soon'
+      title: 'Practice Integration',
+      description: 'Non-PHI data syncs with clinic dashboards for personalized care recommendations.',
+      color: 'from-teal-500 to-green-500',
+      category: 'Wellness App'
+    },
+    // Retreat Management
+    {
+      icon: Mountain,
+      title: 'Booking & Payments',
+      description: 'Integrated with Stripe and booking platforms for seamless transactions.',
+      color: 'from-blue-600 to-indigo-600',
+      category: 'Retreats'
     },
     {
-      icon: Calendar,
-      title: 'Predictive Intelligence',
-      description: 'Advanced AI algorithms analyze 35+ environmental parameters to predict air quality health impacts before they affect you.',
-      color: 'from-brand-purple to-purple-600',
-      badge: 'Coming Soon'
+      icon: Users,
+      title: 'Guest Personalization',
+      description: 'Dietary needs, wellness goals, and room assignments automated.',
+      color: 'from-purple-600 to-pink-600',
+      category: 'Retreats'
     },
     {
-      icon: Sparkles,
-      title: 'Personalized Action Plans',
-      description: 'Receive instant guidance on how to protect yourself when exposed to contaminants - from outdoor activities to indoor air management.',
-      color: 'from-brand-blue to-cyan-600'
+      icon: Mail,
+      title: 'Pre-Retreat Communication',
+      description: 'Automated emails/SMS with itineraries, travel details, and preparation guides.',
+      color: 'from-cyan-600 to-teal-600',
+      category: 'Retreats'
     },
     {
-      icon: Activity,
-      title: 'Intelligent Health Tracking',
-      description: 'Our AI agent learns from your historical data to predict and prevent your next respiratory flare-up or poor air quality episode.',
-      color: 'from-brand-success to-teal-600',
-      badge: 'Coming Soon'
+      icon: CheckCircle,
+      title: 'During Retreat',
+      description: 'QR-based check-in, scheduling, and staff notifications for smooth operations.',
+      color: 'from-green-600 to-emerald-600',
+      category: 'Retreats'
     },
     {
-      icon: Trophy,
-      title: 'Progress Journey',
-      description: 'Track your environmental health wins, build streaks, and unlock milestones as you master your air quality management.',
-      color: 'from-brand-warning to-orange-600',
-      badge: 'Coming Soon'
-    },
-    {
-      icon: Home,
-      title: 'Smart Home Integration',
-      description: 'Seamlessly connect with your existing smart devices for automated air purification, alerts, and emergency response protocols.',
-      color: 'from-pink-600 to-rose-600',
-      badge: 'Coming Soon'
-    },
-    {
-      icon: Brain,
-      title: 'AI Health Assistant',
-      description: 'Get instant answers to your air quality questions, personalized health recommendations, and emergency guidance from our AI-powered assistant.',
-      color: 'from-indigo-600 to-purple-600',
-      badge: 'Coming Soon'
-    },
-    {
-      icon: Bell,
-      title: 'Smart Alerts & Notifications',
-      description: 'Receive timely alerts about air quality changes, health risks, and optimal times for outdoor activities based on your personal health profile.',
-      color: 'from-red-600 to-pink-600',
-      badge: 'Coming Soon'
-    },
-    {
-      icon: LineChart,
-      title: 'Advanced Analytics Dashboard',
-      description: 'Visualize trends, correlate symptoms with environmental factors, and understand your long-term respiratory health patterns.',
-      color: 'from-cyan-600 to-blue-600',
-      badge: 'Coming Soon'
-    },
-    {
-      icon: Shield,
-      title: 'Emergency Response System',
-      description: 'Automatic detection of severe air quality events with instant emergency action plans and healthcare provider notifications.',
-      color: 'from-orange-600 to-red-600',
-      badge: 'Coming Soon'
-    },
-    {
-      icon: Zap,
-      title: 'Habit Building Coach',
-      description: 'Develop healthy environmental habits with personalized challenges, reminders, and motivation to improve your respiratory wellness.',
-      color: 'from-yellow-600 to-orange-600',
-      badge: 'Coming Soon'
-    },
-    {
-      icon: MessageSquare,
-      title: 'Community Support Network',
-      description: 'Join a community of people managing respiratory health, share experiences, and learn from others in similar environmental conditions.',
-      color: 'from-teal-600 to-green-600',
-      badge: 'Coming Soon'
+      icon: TrendingUp,
+      title: 'Post-Retreat Follow-Up',
+      description: 'Feedback forms and optional app connections for ongoing wellness support.',
+      color: 'from-amber-600 to-orange-600',
+      category: 'Retreats'
     }
   ];
 
@@ -123,10 +124,10 @@ export default function Features() {
       <div className="max-w-7xl mx-auto px-6">
         <div className="text-center mb-16">
           <h2 className="text-5xl md:text-6xl font-bold text-slate-900 mb-6">
-            Your Daily Environmental Coach
+            Complete Wellness Automation
           </h2>
           <p className="text-xl text-slate-600 max-w-3xl mx-auto">
-            See the world's first AI respiratory companion built for real-world living.
+            From therapy practices to personal wellness to immersive retreats — all connected in one ecosystem.
           </p>
         </div>
 
@@ -138,11 +139,6 @@ export default function Features() {
                 key={index}
                 className="group relative bg-gradient-to-br from-slate-50 to-white rounded-2xl p-8 shadow-lg hover:shadow-2xl transition-all hover:-translate-y-2 border border-slate-200 overflow-hidden"
               >
-                {feature.badge && (
-                  <div className="absolute top-4 right-4 px-3 py-1 bg-emerald-100 text-brand-purple text-xs font-semibold rounded-full">
-                    {feature.badge}
-                  </div>
-                )}
                 <div className={`w-14 h-14 bg-gradient-to-br ${feature.color} rounded-xl flex items-center justify-center mb-4 group-hover:scale-110 transition-transform shadow-lg`}>
                   <Icon className="text-white" size={28} />
                 </div>

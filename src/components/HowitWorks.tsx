@@ -1,22 +1,21 @@
-import React from 'react';
-import { Wifi, Brain, UserCheck } from 'lucide-react';
+import { Building2, Smartphone, Mountain, Network } from 'lucide-react';
 
 export default function HowItWorks() {
   const steps = [
     {
-      icon: Wifi,
-      title: 'Sense the Air',
-      description: 'We collect environmental data from trusted global APIs and nearby sensors - including PM2.5, ozone, CO2, VOCs, pollen, fire smoke, and even solar activity.'
+      icon: Building2,
+      title: 'Therapy Practice Automation',
+      description: 'HIPAA-compliant automation for intake, scheduling, documentation, and client retention. Reduce admin work by 228 hours per week while staying fully compliant.'
     },
     {
-      icon: Brain,
-      title: 'Analyze with AI',
-      description: 'Our medical-grade algorithms model your local exposure risk and predict tomorrow\'s breathing conditions.'
+      icon: Smartphone,
+      title: 'Wellness App',
+      description: 'Daily wellness intelligence combining air quality, mood tracking, and mindful guidance. Keep clients engaged between sessions with personalized environmental insights.'
     },
     {
-      icon: UserCheck,
-      title: 'Personalize Your Guidance',
-      description: 'You receive a daily AI briefing that translates complex air science into simple health actions you can actually use.'
+      icon: Mountain,
+      title: 'Retreat Management',
+      description: 'End-to-end automation for wellness retreats and therapy intensives — from booking to post-retreat follow-ups, creating seamless guest experiences.'
     }
   ];
 
@@ -25,13 +24,13 @@ export default function HowItWorks() {
       <div className="max-w-6xl mx-auto px-6">
         <div className="text-center mb-16">
           <div className="inline-flex items-center gap-2 mb-4">
-            <Brain className="text-blue-600" size={32} />
+            <Network className="text-blue-600" size={32} />
           </div>
           <h2 className="text-5xl md:text-6xl font-bold text-slate-900 mb-6">
-            How Authenticai Works
+            The Connected Wellness Ecosystem
           </h2>
           <p className="text-xl text-slate-600 max-w-3xl mx-auto">
-            Authenticai combines science, data, and AI to transform environmental chaos into clear health guidance.
+            AuthenticAI creates a continuous circle of care — where every interaction, from first contact to long-term wellness, is connected, measurable, and meaningful.
           </p>
         </div>
 
@@ -58,7 +57,7 @@ export default function HowItWorks() {
 
         <div className="text-center">
           <p className="text-3xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-brand-purple to-brand-blue">
-            Your air becomes your ally.
+            Connect every journey. Amplify every outcome.
           </p>
         </div>
       </div>
