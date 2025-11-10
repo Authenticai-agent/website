@@ -20,14 +20,14 @@ export default function Story() {
               Founded by <span className="font-bold text-slate-900">Dr. Jura Virkutyte</span> and <span className="font-bold text-slate-900">Valentina Kuncaitiene</span>, AuthenticAI was born from lived experience and decades of research in air quality and environmental health.
             </p>
             <p>
-              After witnessing the personal impact of asthma and pollution-related illnesses, our founders created AuthenticAI to transform science into everyday empowerment. But they saw that true wellness needed more than just air quality monitoring — it needed a connected ecosystem that could support every aspect of the healing journey.
+              After witnessing the personal impact of asthma and pollution-related illnesses, our founders created AuthenticAI to transform science into everyday empowerment. But they discovered a deeper truth: environmental stress and mental health are intrinsically linked. Poor air quality triggers anxiety, depression, and cognitive decline — while mental stress amplifies physical symptoms.
             </p>
             <p>
-              This insight led to the evolution of AuthenticAI: from environmental intelligence to a comprehensive Connected Wellness Ecosystem that bridges therapy practices, personal wellness, and immersive retreats. Because real healing happens when every touchpoint works together seamlessly.
+              This revelation birthed our mission: to create the first Connected Wellness Ecosystem that addresses the mind-body connection holistically. By bridging therapy practices, environmental wellness intelligence, and immersive retreat experiences, we provide continuous care that treats the whole person — not just isolated symptoms. Because true healing happens when mental, physical, and environmental wellness work together seamlessly.
             </p>
             <div className="pt-8 text-center">
               <p className="text-3xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-brand-purple to-brand-blue">
-                From invisible air to connected wellness — transforming every journey.
+                From environmental stress to mental clarity — healing the whole person.
               </p>
             </div>
           </div>
