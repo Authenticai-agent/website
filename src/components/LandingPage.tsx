@@ -14,7 +14,6 @@ import Footer from './Footer';
 
 interface LandingPageProps {
   onEnterApp: () => void;
-  onViewInvestorDeck: () => void;
   onViewFAQ: () => void;
   onViewTerms: () => void;
   onViewPrivacy: () => void;
@@ -23,7 +22,7 @@ interface LandingPageProps {
   onViewAccessibility: () => void;
 }
 
-export default function LandingPage({ onEnterApp, onViewInvestorDeck, onViewFAQ, onViewTerms, onViewPrivacy, onViewHIPAA, onViewSecurity, onViewAccessibility }: LandingPageProps) {
+export default function LandingPage({ onEnterApp, onViewFAQ, onViewTerms, onViewPrivacy, onViewHIPAA, onViewSecurity, onViewAccessibility }: LandingPageProps) {
   const [scrolled, setScrolled] = useState(false);
 
   useEffect(() => {
@@ -42,7 +41,7 @@ export default function LandingPage({ onEnterApp, onViewInvestorDeck, onViewFAQ,
       <Features />
       <ForEveryBreath />
       <Privacy />
-      <Partners onViewInvestorDeck={onViewInvestorDeck} />
+      <Partners />
       <AboutUs />
       <Story />
       <Contact onViewFAQ={onViewFAQ} />
