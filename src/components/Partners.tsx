@@ -1,11 +1,10 @@
-import React from 'react';
 import { Briefcase, Mail } from 'lucide-react';
 
 interface PartnersProps {
   // No props needed for now
 }
 
-export default function Partners({ }: PartnersProps) {
+export default function Partners(_props: PartnersProps) {
   return (
     <section className="py-24 bg-white">
       <div className="max-w-6xl mx-auto px-6">

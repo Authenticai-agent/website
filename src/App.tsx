@@ -1,4 +1,3 @@
-import React from 'react';
 import { BrowserRouter as Router, Routes, Route, Navigate, useNavigate } from 'react-router-dom';
 import LandingPage from './components/LandingPage';
 import Dashboard from './components/dashboard/Dashboard';
@@ -50,14 +49,14 @@ function AppRoutes() {
         if (view === 'dashboard') navigate('/dashboard');
         if (view === 'airquality') navigate('/airquality');
       }} />} />
-      <Route path="/faq" element={<FAQ onBack={handleBack} />} />
+      <Route path="/faq" element={<FAQ onClose={handleBack} />} />
       <Route path="/terms" element={<Terms onBack={handleBack} />} />
       <Route path="/privacy" element={<PrivacyPolicy onBack={handleBack} />} />
-      <Route path="/support" element={<Support onBack={handleBack} />} />
+      <Route path="/support" element={<Support />} />
       <Route path="/security" element={<Security onBack={handleBack} />} />
       <Route path="/accessibility" element={<Accessibility onBack={handleBack} />} />
       <Route path="/hipaa-notice" element={<HIPAANotice onBack={handleBack} />} />
-      <Route path="/contact" element={<Contact onBack={handleBack} />} />
+      <Route path="/contact" element={<Contact onViewFAQ={handleViewFAQ} />} />
       <Route path="*" element={<Navigate to="/" replace />} />
     </Routes>
   );
