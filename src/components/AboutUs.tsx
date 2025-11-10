@@ -74,7 +74,7 @@ export default function AboutUs() {
               Our Mission
             </h3>
             <p className="text-lg text-slate-700 leading-relaxed">
-              AuthenticAI creates a continuous circle of care where every interaction — from therapy practices to wellness apps to immersive retreats — is connected, measurable, and meaningful. We believe wellness should be automated, personalized, and accessible.
+              AuthenticAI creates a continuous circle of care where every interaction, from therapy practices to wellness apps to immersive retreats, is connected, measurable, and meaningful. We believe wellness should be automated, personalized, and accessible.
             </p>
           </div>
         </div>
