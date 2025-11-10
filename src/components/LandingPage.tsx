@@ -37,10 +37,10 @@ export default function LandingPage({ onEnterApp, onViewFAQ, onViewTerms, onView
   return (
     <div className="min-h-screen bg-white">
       <Hero scrolled={scrolled} onEnterApp={onEnterApp} />
+      <ForEveryBreath />
       <InvisibleCrisis />
       <HowitWorks />
       <Features />
-      <ForEveryBreath />
       <Privacy />
       <Partners />
       <AboutUs />
