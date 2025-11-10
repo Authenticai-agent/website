@@ -19,11 +19,9 @@ interface LandingPageProps {
   onViewHIPAA: () => void;
   onViewSecurity: () => void;
   onViewAccessibility: () => void;
-  onViewSupport: () => void;
-  onViewContact: () => void;
 }
 
-export default function LandingPage({ onEnterApp, onViewFAQ, onViewTerms, onViewPrivacy, onViewHIPAA, onViewSecurity, onViewAccessibility, onViewSupport, onViewContact }: LandingPageProps) {
+export default function LandingPage({ onEnterApp, onViewFAQ, onViewTerms, onViewPrivacy, onViewHIPAA, onViewSecurity, onViewAccessibility }: LandingPageProps) {
   const [scrolled, setScrolled] = useState(false);
 
   useEffect(() => {

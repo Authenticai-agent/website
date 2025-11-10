@@ -20,11 +20,9 @@ function AppRoutes() {
   const handleViewFAQ = () => navigate('/faq');
   const handleViewTerms = () => navigate('/terms');
   const handleViewPrivacy = () => navigate('/privacy');
-  const handleViewSupport = () => navigate('/support');
   const handleViewSecurity = () => navigate('/security');
   const handleViewAccessibility = () => navigate('/accessibility');
   const handleViewHIPAANotice = () => navigate('/hipaa-notice');
-  const handleViewContact = () => navigate('/contact');
   const handleBack = () => navigate('/');
   const handleNavigateToAirQuality = () => navigate('/airquality');
 
@@ -36,11 +34,9 @@ function AppRoutes() {
           onViewFAQ={handleViewFAQ}
           onViewTerms={handleViewTerms}
           onViewPrivacy={handleViewPrivacy}
-          onViewSupport={handleViewSupport}
           onViewSecurity={handleViewSecurity}
           onViewAccessibility={handleViewAccessibility}
-          onViewHIPAANotice={handleViewHIPAANotice}
-          onViewContact={handleViewContact}
+          onViewHIPAA={handleViewHIPAANotice}
         />
       } />
       <Route path="/dashboard" element={<Dashboard onBack={handleBack} onNavigateToAirQuality={handleNavigateToAirQuality} />} />
