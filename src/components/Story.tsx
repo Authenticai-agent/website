@@ -16,7 +16,7 @@ export default function Story() {
         <div className="bg-white rounded-3xl shadow-2xl p-12 border border-slate-200">
           <div className="max-w-4xl mx-auto space-y-6 text-lg text-slate-700 leading-relaxed">
             <p>
-              Founded by <span className="font-bold text-slate-900">Dr. Jura Virkutyte</span> — a leading environmental health scientist who spent 25+ years studying how invisible pollutants affect our bodies — and <span className="font-bold text-slate-900">Valentina Kuncaitiene</span>, a scaling expert who witnessed firsthand how environmental stress impacts workplace wellness and productivity.
+              Founded by <span className="font-bold text-slate-900">Dr. Jura Virkutyte</span>, a leading environmental health scientist who spent 25+ years studying how invisible pollutants affect our bodies, and <span className="font-bold text-slate-900">Valentina Kuncaitiene</span>, a scaling expert who witnessed firsthand how environmental stress impacts workplace wellness and productivity.
             </p>
             <p>
               Their journey became deeply personal when Dr. Virkutyte's own family struggled with pollution-triggered asthma attacks that spiraled into anxiety and depression. They watched as environmental toxins not only damaged lungs but also fractured mental health, creating a vicious cycle where stress worsened physical symptoms, and poor air quality deepened mental distress. This wasn't just scientific data — it was lived reality.
