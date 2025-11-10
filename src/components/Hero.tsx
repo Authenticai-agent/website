@@ -41,7 +41,7 @@ export default function Hero({ scrolled, onEnterApp }: HeroProps) {
           </h1>
 
           <p className="text-xl md:text-2xl text-slate-600 mb-12 max-w-3xl mx-auto leading-relaxed">
-            AuthenticAI bridges therapy practices, retreats, and personal wellness intelligence into a single, seamless flow — connecting every journey from first contact to long-term wellness.
+            <span className="font-bold text-brand-purple">Connecting Mind, Body & Soul.</span> AuthenticAI bridges therapy automation, wellness intelligence, and transformative retreats into one seamless ecosystem — healing the whole person from first contact to complete wellness.
           </p>
 
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">

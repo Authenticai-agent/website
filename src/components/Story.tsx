@@ -25,11 +25,46 @@ export default function Story() {
               Through their research and personal struggles, they uncovered what traditional medicine missed: environmental stress is a silent mental health crisis. Every polluted day increases anxiety rates. Every asthma attack carries the weight of trauma. Every cognitive fog from poor air quality affects emotional resilience. They realized you cannot treat the body without addressing the mind, and you cannot heal the mind without cleaning the environment.
             </p>
             <p>
-              This breakthrough insight transformed their mission. AuthenticAI became the first platform to bridge environmental health science with mental health care, creating a Connected Wellness Ecosystem where therapy practices understand environmental triggers, the wellness app monitors both air quality and emotional well-being, and retreats provide healing spaces free from environmental stressors.
+              This breakthrough insight transformed their mission. AuthenticAI became the first platform to bridge environmental health science with mental health care, creating a revolutionary approach to healing that connects mind, body, and soul.
+            </p>
+            <div className="bg-gradient-to-r from-brand-purple/10 to-brand-blue/10 rounded-2xl p-8 my-8 border-l-4 border-brand-purple">
+              <h3 className="text-2xl font-bold text-slate-900 mb-6 text-center">Our Three Pillars of Complete Wellness</h3>
+              <div className="space-y-4">
+                <div className="flex items-start gap-4">
+                  <div className="w-8 h-8 bg-brand-purple rounded-lg flex items-center justify-center flex-shrink-0 mt-1">
+                    <span className="text-white font-bold text-sm">1</span>
+                  </div>
+                  <div>
+                    <h4 className="font-bold text-slate-900 mb-1">🏥 Therapy Practice Automation</h4>
+                    <p className="text-slate-700">Workflow automation that frees therapists from administrative burden, letting them spend more time healing people instead of paperwork.</p>
+                  </div>
+                </div>
+                <div className="flex items-start gap-4">
+                  <div className="w-8 h-8 bg-brand-purple rounded-lg flex items-center justify-center flex-shrink-0 mt-1">
+                    <span className="text-white font-bold text-sm">2</span>
+                  </div>
+                  <div>
+                    <h4 className="font-bold text-slate-900 mb-1">📱 Wellness Intelligence Bridge</h4>
+                    <p className="text-slate-700">Personal app that connects therapy progress, environmental insights, and daily wellness habits — the vital link between professional care and everyday life.</p>
+                  </div>
+                </div>
+                <div className="flex items-start gap-4">
+                  <div className="w-8 h-8 bg-brand-purple rounded-lg flex items-center justify-center flex-shrink-0 mt-1">
+                    <span className="text-white font-bold text-sm">3</span>
+                  </div>
+                  <div>
+                    <h4 className="font-bold text-slate-900 mb-1">🏔️ Immersive Retreat Experiences</h4>
+                    <p className="text-slate-700">Curated retreats that nourish body, mind, and soul in environments optimized for deep healing and transformation.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <p>
+              Together, these three pillars create a seamless wellness journey where every touchpoint works in harmony — from the therapy office to daily life to transformative retreat experiences. This is how we heal the whole person.
             </p>
             <div className="pt-8 text-center">
               <p className="text-3xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-brand-purple to-brand-blue">
-                From environmental science to mental wellness — healing where mind meets environment.
+                Connecting Mind, Body & Soul — Where Science Meets Complete Wellness.
               </p>
             </div>
           </div>
