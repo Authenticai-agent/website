@@ -9,12 +9,56 @@ interface FAQItem {
 
 const faqData: FAQItem[] = [
   {
-    question: "What is AuthentiCare and how does it work?",
-    answer: "AuthentiCare (Authenticai) is an environmental health platform that predicts air quality health impacts 1-3 days in advance. We analyze 35+ environmental parameters combined with your personal health profile to provide personalized warnings and actionable guidance before respiratory issues occur."
+    question: "What is AuthenticAI and how does it work?",
+    answer: "AuthenticAI is a Connected Wellness Ecosystem that bridges therapy practices, wellness apps, and retreat management. We provide AI-powered automation for healthcare professionals, personalized wellness intelligence for clients, and seamless retreat experiences - all working together to heal the whole person."
   },
   {
-    question: "How do I get started with the Daily Briefing?",
-    answer: "Simply access the app through our web platform, allow location permissions, and you'll immediately receive your personalized daily briefing. No complex setup required - your first briefing will be ready within seconds of signing in."
+    question: "How does the therapy practice automation work?",
+    answer: "Our therapy automation handles HIPAA-compliant intake forms, intelligent scheduling, automated documentation, AI-powered SOAP notes, client retention workflows, and insurance verification. Practices save 228+ hours weekly while improving client care and outcomes."
+  },
+  {
+    question: "Is the therapy automation HIPAA-compliant?",
+    answer: "Yes, absolutely. All therapy practice automation features are fully HIPAA-compliant with end-to-end encryption, secure data storage, audit trails, and role-based access controls. We prioritize patient privacy and security in every aspect of our system."
+  },
+  {
+    question: "What types of therapy practices can use AuthenticAI?",
+    answer: "AuthenticAI works with mental health therapists, physical therapists, occupational therapists, speech therapists, wellness coaches, and other healthcare providers. Our system adapts to different specialties while maintaining compliance and efficiency."
+  },
+  {
+    question: "How does the wellness app connect to therapy sessions?",
+    answer: "The wellness app serves as the vital bridge between therapy sessions. Clients receive personalized environmental insights, mood tracking, mindful guidance, and progress monitoring that complement their therapeutic goals. Therapists can track client engagement and adjust treatment plans accordingly."
+  },
+  {
+    question: "What retreat management features do you offer?",
+    answer: "Our retreat system handles end-to-end automation including booking management, guest communication, pre-retreat preparation, on-site coordination, post-retreat follow-ups, and integration with therapy progress. Retreat organizers see 4.8x ROI through streamlined operations."
+  },
+  {
+    question: "How do retreats integrate with therapy and the wellness app?",
+    answer: "Retreats become part of the continuous care journey. Guests prepare using the wellness app, therapists track progress before and after retreats, and post-retreat follow-ups ensure lasting benefits. This creates a seamless wellness experience across all touchpoints."
+  },
+  {
+    question: "Can clients use the wellness app without being in therapy?",
+    answer: "Yes! The wellness app is available for anyone seeking personalized environmental insights, mood tracking, and wellness guidance. While it integrates beautifully with therapy, it also stands alone as a comprehensive wellness intelligence tool."
+  },
+  {
+    question: "How do you ensure data privacy across all three pillars?",
+    answer: "We maintain 100% HIPAA-compliant security across therapy practices, wellness app data, and retreat information. All data is encrypted, access-controlled, and never shared with third parties without explicit consent."
+  },
+  {
+    question: "How long does it take to implement therapy automation?",
+    answer: "Implementation typically takes 2-4 weeks depending on practice size and complexity. We provide dedicated onboarding, data migration assistance, staff training, and ongoing support to ensure smooth transition with minimal disruption to client care."
+  },
+  {
+    question: "What are the pricing options for therapy practices?",
+    answer: "We offer flexible pricing based on practice size and needs. Plans include solo practitioner, small group (2-10 providers), and enterprise solutions. Contact us for a custom quote based on your specific requirements and volume."
+  },
+  {
+    question: "How do retreat organizers get started?",
+    answer: "Retreat organizers can start with our onboarding program that includes setup assistance, staff training, and integration with existing booking systems. Most retreats are fully operational within 1-2 weeks with our streamlined implementation process."
+  },
+  {
+    question: "Can existing clients import their data into AuthenticAI?",
+    answer: "Yes, we support data import from most major EHR systems, scheduling platforms, and wellness apps. Our team assists with secure data migration to ensure continuity of care and preserve historical information."
   },
   {
     question: "Do I need to create an account?",
