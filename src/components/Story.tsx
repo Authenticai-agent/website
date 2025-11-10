@@ -16,17 +16,20 @@ export default function Story() {
         <div className="bg-white rounded-3xl shadow-2xl p-12 border border-slate-200">
           <div className="max-w-4xl mx-auto space-y-6 text-lg text-slate-700 leading-relaxed">
             <p>
-              Founded by <span className="font-bold text-slate-900">Dr. Jura Virkutyte</span> and <span className="font-bold text-slate-900">Valentina Kuncaitiene</span>, AuthenticAI was born from lived experience and decades of research in air quality and environmental health.
+              Founded by <span className="font-bold text-slate-900">Dr. Jura Virkutyte</span> — a leading environmental health scientist who spent 25+ years studying how invisible pollutants affect our bodies — and <span className="font-bold text-slate-900">Valentina Kuncaitiene</span>, a scaling expert who witnessed firsthand how environmental stress impacts workplace wellness and productivity.
             </p>
             <p>
-              After witnessing the personal impact of asthma and pollution-related illnesses, our founders created AuthenticAI to transform science into everyday empowerment. But they discovered a deeper truth: environmental stress and mental health are intrinsically linked. Poor air quality triggers anxiety, depression, and cognitive decline — while mental stress amplifies physical symptoms.
+              Their journey became deeply personal when Dr. Virkutyte's own family struggled with pollution-triggered asthma attacks that spiraled into anxiety and depression. They watched as environmental toxins not only damaged lungs but also fractured mental health, creating a vicious cycle where stress worsened physical symptoms, and poor air quality deepened mental distress. This wasn't just scientific data — it was lived reality.
             </p>
             <p>
-              This revelation birthed our mission: to create the first Connected Wellness Ecosystem that addresses the mind-body connection holistically. By bridging therapy practices, environmental wellness intelligence, and immersive retreat experiences, we provide continuous care that treats the whole person — not just isolated symptoms. Because true healing happens when mental, physical, and environmental wellness work together seamlessly.
+              Through their research and personal struggles, they uncovered what traditional medicine missed: environmental stress is a silent mental health crisis. Every polluted day increases anxiety rates. Every asthma attack carries the weight of trauma. Every cognitive fog from poor air quality affects emotional resilience. They realized you cannot treat the body without addressing the mind, and you cannot heal the mind without cleaning the environment.
+            </p>
+            <p>
+              This breakthrough insight transformed their mission. AuthenticAI became the first platform to bridge environmental health science with mental health care, creating a Connected Wellness Ecosystem where therapy practices understand environmental triggers, the wellness app monitors both air quality and emotional well-being, and retreats provide healing spaces free from environmental stressors.
             </p>
             <div className="pt-8 text-center">
               <p className="text-3xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-brand-purple to-brand-blue">
-                From environmental stress to mental clarity — healing the whole person.
+                From environmental science to mental wellness — healing where mind meets environment.
               </p>
             </div>
           </div>
